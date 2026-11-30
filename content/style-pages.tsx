@@ -228,9 +228,9 @@ export const stylePages: readonly StylePage[] = [
     slug: "small-caps",
     name: "Small Caps",
     h1: "Discord Small Caps Font Generator",
-    title: "Discord Small Caps Generator – Tiny Text Copy & Paste",
+    title: "Discord Small Caps Font Generator – Copy & Paste ꜱᴍᴀʟʟ ᴄᴀᴘꜱ",
     description:
-      "Make small caps and tiny text for Discord. Copy and paste ᴛɪɴʏ ᴄᴀᴘꜱ, superscript and subscript Discord fonts for minimal names, bios and channels.",
+      "Make small caps text for Discord. Copy and paste ꜱᴍᴀʟʟ ᴄᴀᴘꜱ, superscript and subscript Discord fonts for clean, minimal names, bios and channels.",
     intro:
       "Get clean, minimal small caps and tiny text for your Discord profile. Type your words and copy the version that fits your style.",
     featured: {
