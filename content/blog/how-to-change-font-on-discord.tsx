@@ -11,7 +11,7 @@ export const changeFontOnDiscord: BlogPost = {
   tagline: "Fancy names, bios, messages & server names",
   icon: "type",
   datePublished: "2026-11-01",
-  dateModified: "2026-11-01",
+  dateModified: "2026-11-30",
   readingMinutes: 8,
   faqs: [
     {
@@ -43,13 +43,14 @@ export const changeFontOnDiscord: BlogPost = {
   body: (
     <>
       <p>
-        Let&apos;s get the awkward part out of the way: Discord doesn&apos;t have a font setting. You
-        can&apos;t open Settings, pick &ldquo;cursive&rdquo; from a menu, and have your whole profile change.
-        I wish you could. A lot of people go looking for that menu and come away thinking fancy Discord names
-        are some kind of Nitro perk or a hack.
+        Let&apos;s get the awkward part out of the way: Discord doesn&apos;t have a font setting for
+        your text. You can&apos;t open Settings, pick &ldquo;cursive&rdquo; from a menu, and have your messages
+        and bio change. Nitro members can now pick a font for their display name with{" "}
+        <Link href="/blog/discord-display-name-styles">Display Name Styles</Link>, but that&apos;s as far as it
+        goes. A lot of people see that and assume every fancy Discord name needs Nitro or a hack.
       </p>
       <p>
-        They&apos;re neither. Those names you see in member lists, like 𝓜𝓸𝓸𝓷 or 𝐒𝐡𝐚𝐝𝐨𝐰, are made with special
+        It doesn&apos;t. Those names you see in member lists, like 𝓜𝓸𝓸𝓷 or 𝐒𝐡𝐚𝐝𝐨𝐰, are made with special
         characters that just happen to look like a different font. Anyone can use them, for free, in about
         thirty seconds.
       </p>
@@ -342,7 +343,7 @@ export const changeFontOnDiscord: BlogPost = {
     <>
       <h2>Ready to try it?</h2>
       <p>
-        That&apos;s really all there is to it. Discord won&apos;t give you a font menu, but Unicode gives you
+        That&apos;s really all there is to it. Discord only offers name fonts with Nitro, but Unicode gives you
         something better: a whole collection of styles you can copy anywhere, for free.
       </p>
       <p>

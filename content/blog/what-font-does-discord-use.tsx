@@ -11,7 +11,7 @@ export const whatFontDoesDiscordUse: BlogPost = {
   tagline: "gg sans, Whitney, Ginto Nord & look-alikes",
   icon: "type",
   datePublished: "2026-11-13",
-  dateModified: "2026-11-13",
+  dateModified: "2026-11-30",
   readingMinutes: 6,
   faqs: [
     {
@@ -254,7 +254,9 @@ export const whatFontDoesDiscordUse: BlogPost = {
       <p>
         Not officially. Discord has no font picker, so you can&apos;t swap gg sans for another typeface in
         settings. What you can change is the size: open <strong>User Settings &gt; Appearance</strong> and use
-        the chat font scaling slider to make text bigger or smaller.
+        the chat font scaling slider to make text bigger or smaller. Nitro&apos;s{" "}
+        <Link href="/blog/discord-display-name-styles">Display Name Styles</Link> can change the font of your
+        name, but not the font of the app.
       </p>
       <p>
         Some people use client mods or custom CSS to force a different font, but those break Discord&apos;s
