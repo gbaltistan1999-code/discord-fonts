@@ -134,12 +134,15 @@ export function articleJsonLd({
   path,
   datePublished,
   dateModified,
+  image,
 }: {
   title: string;
   description: string;
   path: string;
   datePublished: string;
   dateModified: string;
+  /** The post's banner, e.g. "/blog/slug.webp". */
+  image?: string;
 }): JsonLd {
   return {
     "@context": "https://schema.org",
@@ -148,8 +151,9 @@ export function articleJsonLd({
     description,
     url: absoluteUrl(path),
     mainEntityOfPage: absoluteUrl(path),
-    // The post's own share image has a hashed URL inside the route group, so use the stable shared one.
-    image: absoluteUrl(DEFAULT_OG_IMAGE.url),
+    // The post's banner when it has one. Otherwise the stable shared image, because the post's own share
+    // image has a hashed URL inside the route group.
+    image: absoluteUrl(image ?? DEFAULT_OG_IMAGE.url),
     datePublished,
     dateModified,
     inLanguage: siteConfig.language,

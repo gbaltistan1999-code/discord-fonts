@@ -417,6 +417,9 @@ export const aestheticServerLayoutIdeas: BlogPost = {
       <h2>Related Tools</h2>
       <ul>
         <li>
+          <Link href="/blog/how-to-make-a-discord-server">How to make a Discord server</Link>: step-by-step setup guide for a brand-new server
+        </li>
+        <li>
           <Link href="/">Discord Fonts Generator</Link>: fancy fonts for channel, role and server names
         </li>
         <li>

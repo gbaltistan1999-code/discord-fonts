@@ -321,6 +321,9 @@ export const makeRolesInDiscord: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
+          <Link href="/blog/how-to-make-a-discord-server">How to make a Discord server</Link>: create your server and set up channels, rules and invites
+        </li>
+        <li>
           <Link href="/blog/aesthetic-discord-server-layout-ideas">
             Aesthetic Discord server layout ideas
           </Link>

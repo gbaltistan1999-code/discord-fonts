@@ -1,3 +1,4 @@
+import { BlogImage } from "@/components/BlogImage";
 import Link from "next/link";
 import type { BlogPost } from ".";
 
@@ -60,6 +61,14 @@ export const addEmojisToDiscordServer: BlogPost = {
   ],
   body: (
     <>
+      <BlogImage
+        src="/blog/how-to-add-emojis-to-discord-server.webp"
+        alt="Discord Server Settings Emoji page with an Upload Emoji button and custom cat, GG, heart, crown and moon emojis, next to a chat message using them as reactions"
+        href="/discord-symbols"
+        label="Discord Symbols"
+        priority
+      />
+
       <p>
         Custom emojis are one of the easiest ways to give a Discord server its own personality. Instead of
         sticking to the standard smileys everyone has, your members can react with your server&apos;s mascot,
@@ -292,6 +301,11 @@ export const addEmojisToDiscordServer: BlogPost = {
       <p>
         Start with a handful of emojis your members will actually use, like a server mascot, a &ldquo;GG&rdquo;
         and a few reaction faces, then grow the collection as your server does.
+      </p>
+      <p>
+        Still setting up? Our guide on{" "}
+        <Link href="/blog/how-to-make-a-discord-server">how to make a Discord server</Link> walks through
+        channels, roles, rules and invites step by step.
       </p>
     </>
   ),

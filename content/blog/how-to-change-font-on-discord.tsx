@@ -1,3 +1,4 @@
+import { BlogImage } from "@/components/BlogImage";
 import Link from "next/link";
 import type { BlogPost } from ".";
 
@@ -42,6 +43,14 @@ export const changeFontOnDiscord: BlogPost = {
   ],
   body: (
     <>
+      <BlogImage
+        src="/blog/how-to-change-font-on-discord.webp"
+        alt="Font generator turning the name Moon into cursive, bold, gothic and small caps styles, with the cursive version copied into a Discord profile display name"
+        href="/"
+        label="Discord Font Generator"
+        priority
+      />
+
       <p>
         Let&apos;s get the awkward part out of the way: Discord doesn&apos;t have a font setting for
         your text. You can&apos;t open Settings, pick &ldquo;cursive&rdquo; from a menu, and have your messages

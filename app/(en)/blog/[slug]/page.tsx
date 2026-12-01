@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
-import { blogPosts, formatPostDate, getBlogPost } from "@/content/blog";
+import { blogPosts, formatPostDate, getBlogPost, getRelatedPosts } from "@/content/blog";
+import { pageImages } from "@/content/page-images";
 import { articleJsonLd, buildMetadata, faqJsonLd } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
@@ -33,7 +34,7 @@ export default async function BlogPostPage({ params }: PageProps) {
   const post = getBlogPost((await params).slug);
   if (!post) notFound();
   const path = `/blog/${post.slug}`;
-  const others = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
+  const others = getRelatedPosts(post.slug);
 
   return (
     <>
@@ -44,6 +45,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           path,
           datePublished: post.datePublished,
           dateModified: post.dateModified,
+          image: pageImages[path]?.[0],
         })}
       />
       {post.faqs.length > 0 && <JsonLd data={faqJsonLd(post.faqs)} />}

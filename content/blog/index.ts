@@ -64,6 +64,36 @@ export function getBlogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
 }
 
+/** Topic groups for "More from the blog". A post not listed here only gets posts from other topics. */
+const blogTopics: Readonly<Record<string, "server" | "profile" | "text">> = {
+  "how-to-make-a-discord-server": "server",
+  "discord-server-rules-template": "server",
+  "discord-welcome-message-ideas": "server",
+  "how-to-make-roles-in-discord": "server",
+  "aesthetic-discord-server-layout-ideas": "server",
+  "how-to-add-emojis-to-discord-server": "server",
+  "discord-display-name-styles": "profile",
+  "invisible-name-discord": "profile",
+  "how-to-change-nickname-on-discord": "profile",
+  "how-to-change-discord-theme": "profile",
+  "what-font-does-discord-use": "text",
+  "discord-colored-text": "text",
+  "how-to-change-font-on-discord": "text",
+};
+
+/**
+ * Related posts: same topic first, then the rest. Both start from the posts just after this one in the list
+ * (wrapping round), so every post gets linked from somewhere, not only the newest ones.
+ */
+export function getRelatedPosts(slug: string, count = 3): BlogPost[] {
+  const index = blogPosts.findIndex((post) => post.slug === slug);
+  const rotated = [...blogPosts.slice(index + 1), ...blogPosts.slice(0, Math.max(index, 0))];
+  const topic = blogTopics[slug];
+  const sameTopic = rotated.filter((post) => topic && blogTopics[post.slug] === topic);
+  const others = rotated.filter((post) => !sameTopic.includes(post));
+  return [...sameTopic, ...others].slice(0, count);
+}
+
 export function formatPostDate(iso: string): string {
   return new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
     year: "numeric",

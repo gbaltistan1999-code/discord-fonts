@@ -290,6 +290,9 @@ export const discordServerRulesTemplate: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
+          <Link href="/blog/how-to-make-a-discord-server">How to make a Discord server</Link>: the full setup guide, from creating the server to inviting people
+        </li>
+        <li>
           <Link href="/blog/aesthetic-discord-server-layout-ideas">
             Aesthetic Discord server layout ideas
           </Link>
