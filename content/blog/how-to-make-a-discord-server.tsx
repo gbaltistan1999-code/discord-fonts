@@ -158,7 +158,8 @@ export const makeADiscordServer: BlogPost = {
       <CopyChipRow items={styledServerNames} />
       <p>
         Make your own with the <Link href="/">Discord font generator</Link>. For the icon, use a square image
-        of at least 512 × 512 pixels. It shows as a circle, so keep the important part in the middle.
+        of at least 512 × 512 pixels. It shows as a circle, so keep the important part in the middle. See our
+        <Link href="/blog/discord-server-banner-and-icon">server banner and icon guide</Link> for every size.
       </p>
       <p>
         To change either later, open <strong>Server Settings → Overview</strong>.
@@ -294,6 +295,9 @@ export const makeADiscordServer: BlogPost = {
     <>
       <h2>Keep Building Your Server</h2>
       <ul>
+        <li>
+          <Link href="/blog/discord-server-banner-and-icon">Discord server banner and icon</Link>: sizes, boost levels and setup
+        </li>
         <li>
           <Link href="/blog/discord-announcement-templates">Discord announcement templates</Link>: posts for
           your #announcements channel

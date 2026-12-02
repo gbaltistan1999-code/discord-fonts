@@ -7,6 +7,7 @@ import { changeNicknameOnDiscord } from "./how-to-change-nickname-on-discord";
 import { makeRolesInDiscord } from "./how-to-make-roles-in-discord";
 import { makeADiscordServer } from "./how-to-make-a-discord-server";
 import { discordAnnouncementTemplates } from "./discord-announcement-templates";
+import { discordServerBannerAndIcon } from "./discord-server-banner-and-icon";
 import { discordDisplayNameStyles } from "./discord-display-name-styles";
 import { discordWelcomeMessageIdeas } from "./discord-welcome-message-ideas";
 import { discordServerRulesTemplate } from "./discord-server-rules-template";
@@ -46,6 +47,7 @@ export interface BlogPost {
 
 /** Newest first. To add a post, create a file in this folder and list it here. */
 export const blogPosts: readonly BlogPost[] = [
+  discordServerBannerAndIcon,
   discordAnnouncementTemplates,
   makeADiscordServer,
   discordDisplayNameStyles,
@@ -69,6 +71,7 @@ export function getBlogPost(slug: string): BlogPost | undefined {
 /** Topic groups for "More from the blog". A post not listed here only gets posts from other topics. */
 const blogTopics: Readonly<Record<string, "server" | "profile" | "text">> = {
   "how-to-make-a-discord-server": "server",
+  "discord-server-banner-and-icon": "server",
   "discord-announcement-templates": "server",
   "discord-server-rules-template": "server",
   "discord-welcome-message-ideas": "server",
