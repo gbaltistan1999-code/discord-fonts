@@ -23,6 +23,7 @@ export const pageImages: Readonly<Record<string, readonly string[]>> = {
   ...Object.fromEntries(
     prefixedLocales.map((l) => [localePath(l, "/discord-timestamp-generator"), timestampImages]),
   ),
+  "/blog/discord-announcement-templates": ["/blog/discord-announcement-templates.webp"],
   "/blog/how-to-make-a-discord-server": ["/blog/how-to-make-a-discord-server.webp"],
   "/blog/how-to-add-emojis-to-discord-server": ["/blog/how-to-add-emojis-to-discord-server.webp"],
   "/blog/how-to-change-font-on-discord": ["/blog/how-to-change-font-on-discord.webp"],

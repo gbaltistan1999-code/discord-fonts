@@ -110,8 +110,8 @@ export const makeADiscordServer: BlogPost = {
       <h2>How to Make a Discord Server on PC (Windows, Mac and Browser)</h2>
       <ol>
         <li>
-          Open Discord and click the <strong>+</strong> (<strong>Add a Server</strong>) button at the bottom of
-          the server list on the left.
+          Open Discord and click the <strong>+</strong> (<strong>Add a Server</strong>) button at the bottom
+          of the server list on the left.
         </li>
         <li>
           Choose <strong>Create My Own</strong>, or pick a template like Gaming, Friends or Study Group.
@@ -145,8 +145,8 @@ export const makeADiscordServer: BlogPost = {
       </ol>
       <p>
         <strong>Template or from scratch?</strong> Templates add a few starter channels for you. If you
-        already know what you want, Create My Own gives you a cleaner start with just a{" "}
-        <code>#general</code> text channel and a General voice channel.
+        already know what you want, Create My Own gives you a cleaner start with just a <code>#general</code>{" "}
+        text channel and a General voice channel.
       </p>
 
       <h2>Step 1: Pick a Server Name and Icon</h2>
@@ -154,9 +154,7 @@ export const makeADiscordServer: BlogPost = {
         Your server name is the first thing people see in an invite, so keep it short and easy to remember.
         Need ideas? Browse our <Link href="/discord-server-names">Discord server names</Link> list.
       </p>
-      <p>
-        Server names accept Unicode, so you can give yours a fancy font. Tap one to copy it:
-      </p>
+      <p>Server names accept Unicode, so you can give yours a fancy font. Tap one to copy it:</p>
       <CopyChipRow items={styledServerNames} />
       <p>
         Make your own with the <Link href="/">Discord font generator</Link>. For the icon, use a square image
@@ -196,9 +194,7 @@ export const makeADiscordServer: BlogPost = {
       </p>
 
       <h2>Step 3: Make Roles</h2>
-      <p>
-        Roles give members colored names and control what they can do. Start with just a few:
-      </p>
+      <p>Roles give members colored names and control what they can do. Start with just a few:</p>
       <ul>
         <li>
           <strong>Admin:</strong> trusted people who help run the server.
@@ -218,8 +214,8 @@ export const makeADiscordServer: BlogPost = {
 
       <h2>Step 4: Write Your Rules</h2>
       <p>
-        Even a small friend server runs smoother with a few clear rules. Post them in a{" "}
-        <code>#rules</code> channel that only admins can type in. You can copy a ready-made set from our{" "}
+        Even a small friend server runs smoother with a few clear rules. Post them in a <code>#rules</code>{" "}
+        channel that only admins can type in. You can copy a ready-made set from our{" "}
         <Link href="/blog/discord-server-rules-template">Discord server rules template</Link>.
       </p>
       <p>
@@ -280,7 +276,8 @@ export const makeADiscordServer: BlogPost = {
           first things new members see.
         </li>
         <li>
-          <strong>Use a consistent style.</strong> Pick one emoji style and one separator for all channel names.
+          <strong>Use a consistent style.</strong> Pick one emoji style and one separator for all channel
+          names.
         </li>
         <li>
           <strong>Give only the permissions people need.</strong> Never give Administrator to someone you
@@ -298,8 +295,14 @@ export const makeADiscordServer: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
-          <Link href="/blog/aesthetic-discord-server-layout-ideas">Aesthetic Discord server layout ideas</Link>:
-          themed channels, categories and roles
+          <Link href="/blog/discord-announcement-templates">Discord announcement templates</Link>: posts for
+          your #announcements channel
+        </li>
+        <li>
+          <Link href="/blog/aesthetic-discord-server-layout-ideas">
+            Aesthetic Discord server layout ideas
+          </Link>
+          : themed channels, categories and roles
         </li>
         <li>
           <Link href="/blog/how-to-make-roles-in-discord">How to make roles in Discord</Link>: colors,

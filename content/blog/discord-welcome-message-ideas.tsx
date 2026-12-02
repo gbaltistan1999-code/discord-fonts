@@ -386,6 +386,9 @@ export const discordWelcomeMessageIdeas: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
+          <Link href="/blog/discord-announcement-templates">Discord announcement templates</Link>: updates, events and giveaways to copy
+        </li>
+        <li>
           <Link href="/blog/how-to-make-a-discord-server">How to make a Discord server</Link>: the full setup guide, from creating the server to inviting people
         </li>
         <li>
