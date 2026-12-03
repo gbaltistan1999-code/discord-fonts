@@ -3,6 +3,7 @@ import { getFormattingPage } from "@/content/i18n/pages/formatting";
 import { localePath, type Locale } from "@/lib/i18n";
 import { buildMetadata, faqJsonLd, webApplicationJsonLd } from "@/lib/seo";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { RelatedGuides } from "./RelatedGuides";
 import { FaqList } from "./FaqList";
 import { FormattingTool } from "./FormattingTool";
 import { JsonLd } from "./JsonLd";
@@ -42,6 +43,8 @@ export function FormattingPage({ locale }: { locale: Locale }) {
       <article className="cv-auto mt-12">
         <Guide />
       </article>
+
+      {locale === "en" && <RelatedGuides slugs={["discord-announcement-templates", "discord-colored-text", "discord-server-rules-template"]} />}
 
       {page.faqs && page.faqs.length > 0 && (
         <div className="cv-auto mt-12">

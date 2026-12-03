@@ -9,6 +9,7 @@ import {
 import { buildMetadata, faqJsonLd, webApplicationJsonLd } from "@/lib/seo";
 import { BigTextGenerator } from "./BigTextGenerator";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { RelatedGuides } from "./RelatedGuides";
 import { FaqList } from "./FaqList";
 import { JsonLd } from "./JsonLd";
 
@@ -75,6 +76,8 @@ export function DiscordBigTextPage() {
       <article className="prose-content cv-auto mt-14">
         <BigTextTips />
       </article>
+
+      <RelatedGuides slugs={["discord-announcement-templates", "discord-welcome-message-ideas", "discord-server-rules-template"]} />
 
       <div className="cv-auto mt-12">
         <FaqList faqs={discordBigTextFaqs} heading={page.faqHeading} />

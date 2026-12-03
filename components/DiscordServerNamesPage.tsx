@@ -15,6 +15,7 @@ import {
 import { buildMetadata, faqJsonLd, webApplicationJsonLd } from "@/lib/seo";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { CopyChips } from "./CopyChips";
+import { RelatedGuides } from "./RelatedGuides";
 import { FaqList } from "./FaqList";
 import { HeroHeading } from "./HeroHeading";
 import { JsonLd } from "./JsonLd";
@@ -134,6 +135,8 @@ export function DiscordServerNamesPage() {
         </p>
         <CopyChips items={serverChannelIdeas} className="mt-5" />
       </section>
+
+      <RelatedGuides slugs={["how-to-make-a-discord-server", "discord-server-banner-and-icon", "aesthetic-discord-server-layout-ideas"]} />
 
       <div className="cv-auto mt-12">
         <FaqList faqs={discordServerNamesFaqs} heading={page.faqHeading} />

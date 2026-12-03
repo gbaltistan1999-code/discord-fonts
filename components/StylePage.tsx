@@ -4,6 +4,7 @@ import { getStrings } from "@/content/i18n";
 import { getStylePages } from "@/content/i18n/pages/styles";
 import { getStylePage, type StylePage } from "@/content/style-pages";
 import { defaultLocale, fill, localePath, type Locale } from "@/lib/i18n";
+import { RelatedGuides } from "./RelatedGuides";
 import { buildMetadata, webApplicationJsonLd } from "@/lib/seo";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { FontGenerator } from "./FontGenerator";
@@ -86,6 +87,8 @@ export function StylePageView({ style, locale }: { style: StylePage; locale: Loc
         {text.body}
         {content.outro}
       </article>
+
+      {locale === defaultLocale && <RelatedGuides slugs={["how-to-change-font-on-discord", "what-font-does-discord-use", "discord-display-name-styles"]} />}
 
       <section aria-labelledby="more-styles" className="cv-auto mt-12">
         <h2 id="more-styles" className="mb-4 text-2xl font-bold tracking-tight">

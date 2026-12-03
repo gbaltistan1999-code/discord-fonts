@@ -9,6 +9,7 @@ import {
 import { buildMetadata, faqJsonLd } from "@/lib/seo";
 import { BioIdeas } from "./BioIdeas";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { RelatedGuides } from "./RelatedGuides";
 import { FaqList } from "./FaqList";
 import { JsonLd } from "./JsonLd";
 
@@ -64,6 +65,8 @@ export function DiscordBioIdeasPage() {
       <article className="prose-content cv-auto mt-14">
         <DiscordBioIdeasArticle />
       </article>
+
+      <RelatedGuides slugs={["discord-profile-banner-and-colors", "discord-display-name-styles", "how-to-change-font-on-discord"]} />
 
       <div className="cv-auto mt-12">
         <FaqList faqs={discordBioIdeasFaqs} heading={page.faqHeading} />

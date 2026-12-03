@@ -22,6 +22,7 @@ import { buildMetadata, faqJsonLd, webApplicationJsonLd } from "@/lib/seo";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { ChannelNameBuilder } from "./ChannelNameBuilder";
 import { ChannelPacks } from "./ChannelPacks";
+import { RelatedGuides } from "./RelatedGuides";
 import { FaqList } from "./FaqList";
 import { HeroHeading } from "./HeroHeading";
 import { JsonLd } from "./JsonLd";
@@ -122,6 +123,8 @@ export function DiscordSymbolsPage({ locale = "en" }: { locale?: Locale }) {
       <article className="prose-content cv-auto mt-14">
         <Article />
       </article>
+
+      {locale === "en" && <RelatedGuides slugs={["aesthetic-discord-server-layout-ideas", "how-to-make-a-discord-server", "how-to-make-roles-in-discord"]} />}
 
       <div className="cv-auto mt-12">
         <FaqList faqs={faqs} heading={page.faqHeading} />
