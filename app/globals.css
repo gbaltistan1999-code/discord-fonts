@@ -4,7 +4,8 @@
 
 /* Light palette */
 :root {
-  --bg: #ffffff;
+  /* Lavender page background, matching the homepage hero. Cards stay white (--surface). */
+  --bg: #f6f0ff;
   --surface: #ffffff;
   --surface-2: #e8f2f1;
   --border: #d3e4e2;
@@ -114,8 +115,12 @@
     scroll-padding-top: 6rem;
   }
 
+  /* Light mode: the lavender background with a soft pink and violet glow at the top, like the homepage hero. */
   body {
-    background: var(--bg);
+    background:
+      radial-gradient(60rem 36rem at 92% -8rem, rgb(217 70 239 / 0.1), transparent 70%),
+      radial-gradient(56rem 36rem at 4% -6rem, rgb(124 58 237 / 0.08), transparent 70%), var(--bg);
+    background-repeat: no-repeat;
     color: var(--text);
   }
 

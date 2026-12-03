@@ -32,7 +32,7 @@ export const rootViewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#ffffff",
+  themeColor: "#f6f0ff",
 };
 
 /** The <html> document for a language: header, footer, toast and skip link around the page. */
