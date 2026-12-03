@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CopyChipRow } from "@/components/ServerLayouts";
 import type { Faq } from "./faqs";
 
 // ---------------------------------------------------------------------------
@@ -35,6 +36,11 @@ export const discordSymbolsFaqs: readonly Faq[] = [
       "Text channel names can't contain spaces, so Discord replaces them with hyphens and makes letters lowercase. Use a symbol like ・ or ︱ between words instead. Voice channels and categories keep spaces.",
   },
   {
+    question: "What is a Discord channel spacer?",
+    answer:
+      "A spacer is a line of symbols, like ━━━━━ ✦ ━━━━━, used to split a channel or role list into sections. Use it as a category name or as the name of a role with no permissions, not as an empty text channel.",
+  },
+  {
     question: "Can I use symbols in my Discord username?",
     answer:
       "Not in your @username, which only allows lowercase letters, numbers, underscores and periods. You can use symbols in your display name, server nickname and About Me.",
@@ -59,6 +65,18 @@ const bestRows = [
   ["Japanese frame", "『🎵』music", "Anime servers"],
   ["Arrow", "»📜︱rules", "Gaming servers"],
 ] as const;
+
+/** Copyable spacer lines for categories and role dividers. */
+const spacers = [
+  "━━━━━ ✦ ━━━━━",
+  "─── ⋆⋅☆⋅⋆ ───",
+  "┈┈┈┈ ♡ ┈┈┈┈",
+  "╭──────────╮",
+  "╰──────────╯",
+  "・。・゜★・。・゜☆",
+  "━━ 𝐒𝐓𝐀𝐅𝐅 ━━",
+  "━━ 𝐌𝐄𝐌𝐁𝐄𝐑𝐒 ━━",
+];
 
 /** Guide below the tools on /discord-symbols. */
 export function DiscordSymbolsArticle() {
@@ -192,6 +210,32 @@ export function DiscordSymbolsArticle() {
         with a short, capitalized name, like &ldquo;🎧︱Music Room&rdquo;, tells members at a glance where to
         hang out.
       </p>
+
+      <h2>Discord Channel Spacers and Dividers</h2>
+      <p>
+        A <strong>spacer</strong> is a line of symbols used to split a long channel list or role list into
+        sections. Tap one to copy it:
+      </p>
+      <CopyChipRow items={spacers} />
+      <p>Where to use them:</p>
+      <ul>
+        <li>
+          <strong>As a category name.</strong> Create a category and paste a spacer as its name, such as
+          &ldquo;━━━━━ ✦ ━━━━━&rdquo;. Categories keep spaces, so the line shows exactly as you paste it.
+        </li>
+        <li>
+          <strong>As a role divider.</strong> Make a role with no permissions called something like
+          &ldquo;━━ 𝐒𝐓𝐀𝐅𝐅 ━━&rdquo; and place it above a group of roles. It splits the role list on members&apos;
+          profiles into neat sections. Our guide on{" "}
+          <Link href="/blog/how-to-make-roles-in-discord">how to make roles in Discord</Link> shows how to order
+          roles.
+        </li>
+        <li>
+          <strong>Not as empty channels.</strong> A text channel used only as a spacer gets turned into
+          lowercase with hyphens and clutters the list. Use a category or a symbol inside the real channel names
+          instead.
+        </li>
+      </ul>
 
       <h2>Why Some Discord Symbols Show as Boxes</h2>
       <p>

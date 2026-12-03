@@ -63,6 +63,16 @@ export const discordServerBannerAndIcon: BlogPost = {
       question: "Is the server banner the same as my profile banner?",
       answer:
         "No. The server banner sits at the top of a server's channel list and is set by the server's admins. Your profile banner is on your personal profile and needs Nitro.",
+      answerContent: (
+        <>
+          No. The server banner sits at the top of a server&apos;s channel list and is set by the
+          server&apos;s admins. Your profile banner is on your personal profile and needs Nitro. See{" "}
+          <Link href="/blog/discord-profile-banner-and-colors">
+            how to change your Discord profile banner
+          </Link>
+          .
+        </>
+      ),
     },
     {
       question: "Why does my server icon look blurry?",

@@ -275,7 +275,10 @@ export const changeDiscordTheme: BlogPost = {
           an Accent color for the border, in your Profile settings.
         </li>
       </ul>
-      <p>Changing one doesn&apos;t change the other.</p>
+      <p>
+        Changing one doesn&apos;t change the other. To set your profile colors and banner, see our guide on{" "}
+        <Link href="/blog/discord-profile-banner-and-colors">how to change your Discord profile banner and colors</Link>.
+      </p>
 
       <h2>Can You Use BetterDiscord or Custom CSS Themes?</h2>
       <p>

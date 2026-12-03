@@ -245,6 +245,9 @@ export const discordDisplayNameStyles: BlogPost = {
       <h2>More Ways to Customize Your Discord</h2>
       <ul>
         <li>
+          <Link href="/blog/discord-profile-banner-and-colors">Discord profile banner and colors</Link>: banner size, banner color and profile themes
+        </li>
+        <li>
           <Link href="/blog/how-to-change-font-on-discord">How to change your font on Discord</Link>: fancy
           fonts for names, bios, messages and server names
         </li>

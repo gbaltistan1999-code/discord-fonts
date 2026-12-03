@@ -8,6 +8,7 @@ import { makeRolesInDiscord } from "./how-to-make-roles-in-discord";
 import { makeADiscordServer } from "./how-to-make-a-discord-server";
 import { discordAnnouncementTemplates } from "./discord-announcement-templates";
 import { discordServerBannerAndIcon } from "./discord-server-banner-and-icon";
+import { discordProfileBannerAndColors } from "./discord-profile-banner-and-colors";
 import { discordDisplayNameStyles } from "./discord-display-name-styles";
 import { discordWelcomeMessageIdeas } from "./discord-welcome-message-ideas";
 import { discordServerRulesTemplate } from "./discord-server-rules-template";
@@ -47,6 +48,7 @@ export interface BlogPost {
 
 /** Newest first. To add a post, create a file in this folder and list it here. */
 export const blogPosts: readonly BlogPost[] = [
+  discordProfileBannerAndColors,
   discordServerBannerAndIcon,
   discordAnnouncementTemplates,
   makeADiscordServer,
@@ -78,6 +80,7 @@ const blogTopics: Readonly<Record<string, "server" | "profile" | "text">> = {
   "how-to-make-roles-in-discord": "server",
   "aesthetic-discord-server-layout-ideas": "server",
   "how-to-add-emojis-to-discord-server": "server",
+  "discord-profile-banner-and-colors": "profile",
   "discord-display-name-styles": "profile",
   "invisible-name-discord": "profile",
   "how-to-change-nickname-on-discord": "profile",
