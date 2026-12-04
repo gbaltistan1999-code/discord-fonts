@@ -296,6 +296,9 @@ export const makeADiscordServer: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
+          <Link href="/blog/how-to-make-a-private-channel-in-discord">How to make a private channel in Discord</Link>: staff chats, VIP lounges and members-only areas
+        </li>
+        <li>
           <Link href="/blog/discord-server-banner-and-icon">Discord server banner and icon</Link>: sizes, boost levels and setup
         </li>
         <li>

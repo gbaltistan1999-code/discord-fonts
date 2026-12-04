@@ -290,6 +290,9 @@ export const discordServerRulesTemplate: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
+          <Link href="/blog/how-to-make-a-private-channel-in-discord">How to make a private channel in Discord</Link>: show channels only after members accept the rules
+        </li>
+        <li>
           <Link href="/blog/discord-announcement-templates">Discord announcement templates</Link>: including a rule-change announcement
         </li>
         <li>
