@@ -290,6 +290,9 @@ export const discordServerBannerAndIcon: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
+          <Link href="/blog/how-to-add-stickers-to-discord-server">How to add stickers to a Discord server</Link>: sticker size, slots and upload steps
+        </li>
+        <li>
           <Link href="/blog/how-to-make-a-discord-server">How to make a Discord server</Link>: the full setup
           guide
         </li>

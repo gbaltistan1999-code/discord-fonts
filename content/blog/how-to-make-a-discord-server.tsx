@@ -241,7 +241,8 @@ export const makeADiscordServer: BlogPost = {
         Custom emojis give your server personality, and every server gets free emoji slots. Upload them in{" "}
         <strong>Server Settings → Emoji</strong>. Our guide on{" "}
         <Link href="/blog/how-to-add-emojis-to-discord-server">how to add emojis to a Discord server</Link>{" "}
-        covers sizes, limits and fixes.
+        covers sizes, limits and fixes. Want bigger reaction images too? See{" "}
+        <Link href="/blog/how-to-add-stickers-to-discord-server">how to add stickers to a Discord server</Link>.
       </p>
 
       <h2>Step 7: Invite People</h2>

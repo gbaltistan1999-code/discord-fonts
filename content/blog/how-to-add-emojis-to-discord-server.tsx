@@ -75,9 +75,9 @@ export const addEmojisToDiscordServer: BlogPost = {
         an inside joke, or a little badge that only makes sense in your community.
       </p>
       <p>
-        They&apos;re also useful. Admins use them for role menus, event check-ins and quick &ldquo;approved&rdquo;
-        or &ldquo;denied&rdquo; reactions. And adding them takes less than a minute once you know where the
-        button is.
+        They&apos;re also useful. Admins use them for role menus, event check-ins and quick
+        &ldquo;approved&rdquo; or &ldquo;denied&rdquo; reactions. And adding them takes less than a minute
+        once you know where the button is.
       </p>
       <p>
         This guide walks you through it on PC and on your phone, then covers the size limits, how many emojis
@@ -91,17 +91,19 @@ export const addEmojisToDiscordServer: BlogPost = {
       </p>
       <ul>
         <li>
-          <strong>Create Expressions</strong> lets you upload new emojis, stickers and soundboard sounds, and
+          <strong>Create Expressions</strong> lets you upload new emojis,{" "}
+          <Link href="/blog/how-to-add-stickers-to-discord-server">stickers</Link> and soundboard sounds, and
           edit or delete the ones you added yourself.
         </li>
         <li>
-          <strong>Manage Expressions</strong> lets you edit or delete every emoji in the server, including ones
-          other people uploaded.
+          <strong>Manage Expressions</strong> lets you edit or delete every emoji in the server, including
+          ones other people uploaded.
         </li>
       </ul>
       <p>
         If you don&apos;t see the Emoji option in Server Settings, you&apos;re missing this permission. Ask a
-        server admin to turn it on for your role under <strong>Server Settings &gt; Roles &gt; Permissions</strong>.
+        server admin to turn it on for your role under{" "}
+        <strong>Server Settings &gt; Roles &gt; Permissions</strong>.
       </p>
 
       <h2>How to add emojis to a Discord server on desktop</h2>
@@ -170,8 +172,8 @@ export const addEmojisToDiscordServer: BlogPost = {
       </div>
       <p>
         Emojis are shown tiny in chat, so simple designs with bold outlines read best. A transparent PNG
-        background looks much cleaner than a white box, especially for people using dark mode. For names, short
-        and clear wins: <code>party_cat</code> is easy to type, <code>IMG_20261110_final2</code> is not.
+        background looks much cleaner than a white box, especially for people using dark mode. For names,
+        short and clear wins: <code>party_cat</code> is easy to type, <code>IMG_20261110_final2</code> is not.
       </p>
 
       <h2>How many emojis can a Discord server have?</h2>
@@ -223,8 +225,8 @@ export const addEmojisToDiscordServer: BlogPost = {
           <strong>Using animated emojis:</strong> sending them in messages needs a Nitro subscription.
         </li>
         <li>
-          <strong>Using emojis in other servers:</strong> taking a server&apos;s custom emojis into other servers
-          or DMs also needs Nitro (Nitro Basic covers custom emojis too).
+          <strong>Using emojis in other servers:</strong> taking a server&apos;s custom emojis into other
+          servers or DMs also needs Nitro (Nitro Basic covers custom emojis too).
         </li>
       </ul>
       <p>
@@ -244,8 +246,8 @@ export const addEmojisToDiscordServer: BlogPost = {
           makes the server feel like theirs.
         </li>
         <li>
-          <strong>Commission an artist.</strong> Many artists sell custom emoji packs, and a matching set looks
-          far more polished than random images.
+          <strong>Commission an artist.</strong> Many artists sell custom emoji packs, and a matching set
+          looks far more polished than random images.
         </li>
         <li>
           <strong>Use free emoji libraries carefully.</strong> Only upload images you have the right to use,
@@ -255,7 +257,8 @@ export const addEmojisToDiscordServer: BlogPost = {
       <p>
         Want text that stands out as much as your emojis? Pair them with a styled server name from our{" "}
         <Link href="/">Discord font generator</Link>, or learn how to{" "}
-        <Link href="/blog/how-to-change-font-on-discord">change your font on Discord</Link> for names and bios.
+        <Link href="/blog/how-to-change-font-on-discord">change your font on Discord</Link> for names and
+        bios.
       </p>
 
       <h2>Fixes for common emoji problems</h2>
@@ -280,7 +283,10 @@ export const addEmojisToDiscordServer: BlogPost = {
         <li>Restart Discord or press Ctrl+R on desktop to refresh the emoji list.</li>
         <li>Check you typed the name exactly, with colons on both sides.</li>
         <li>Animated emojis and emojis from other servers only work with Nitro.</li>
-        <li>If the server lost a boost level, emojis above the free limit are unavailable until it&apos;s regained.</li>
+        <li>
+          If the server lost a boost level, emojis above the free limit are unavailable until it&apos;s
+          regained.
+        </li>
       </ul>
       <p>
         Once your emojis are set up, make your announcements match. Our guide to{" "}
@@ -294,13 +300,13 @@ export const addEmojisToDiscordServer: BlogPost = {
     <>
       <h2>Wrapping up</h2>
       <p>
-        Adding emojis to a Discord server comes down to three things: the right permission, a small square image
-        under 256 KB, and a free slot. Open <strong>Server Settings &gt; Emoji</strong>, hit Upload Emoji, and
-        your community has a new way to react in seconds.
+        Adding emojis to a Discord server comes down to three things: the right permission, a small square
+        image under 256 KB, and a free slot. Open <strong>Server Settings &gt; Emoji</strong>, hit Upload
+        Emoji, and your community has a new way to react in seconds.
       </p>
       <p>
-        Start with a handful of emojis your members will actually use, like a server mascot, a &ldquo;GG&rdquo;
-        and a few reaction faces, then grow the collection as your server does.
+        Start with a handful of emojis your members will actually use, like a server mascot, a
+        &ldquo;GG&rdquo; and a few reaction faces, then grow the collection as your server does.
       </p>
       <p>
         Still setting up? Our guide on{" "}

@@ -24,6 +24,7 @@ export const pageImages: Readonly<Record<string, readonly string[]>> = {
     prefixedLocales.map((l) => [localePath(l, "/discord-timestamp-generator"), timestampImages]),
   ),
   "/blog/discord-announcement-templates": ["/blog/discord-announcement-templates.webp"],
+  "/blog/how-to-add-stickers-to-discord-server": ["/blog/how-to-add-stickers-to-discord-server.webp"],
   "/blog/how-to-make-a-private-channel-in-discord": ["/blog/how-to-make-a-private-channel-in-discord.webp"],
   "/blog/discord-profile-banner-and-colors": ["/blog/discord-profile-banner-and-colors.webp"],
   "/blog/discord-server-banner-and-icon": ["/blog/discord-server-banner-and-icon.webp"],
