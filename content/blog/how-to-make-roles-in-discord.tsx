@@ -322,6 +322,9 @@ export const makeRolesInDiscord: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
+          <Link href="/blog/how-to-make-a-poll-in-discord">How to make a poll in Discord</Link>: and control who can create them
+        </li>
+        <li>
           <Link href="/blog/how-to-make-a-private-channel-in-discord">How to make a private channel in Discord</Link>: hide channels from everyone except chosen roles
         </li>
         <li>

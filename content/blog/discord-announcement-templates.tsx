@@ -208,6 +208,10 @@ export const discordAnnouncementTemplates: BlogPost = {
       <h2 id="quick">Quick One-Line Announcements</h2>
       <p>Not everything needs a big post. Tap a line to copy it:</p>
       <CopyLineList items={quickLines} />
+      <p>
+        Asking members to vote? Use Discord&apos;s built-in polls: see our guide on{" "}
+        <Link href="/blog/how-to-make-a-poll-in-discord">how to make a poll in Discord</Link>.
+      </p>
 
       <h2 id="formatting">How to Format a Discord Announcement</h2>
       <p>The templates use Discord&apos;s built-in Markdown. Here&apos;s what each part does:</p>
@@ -323,6 +327,9 @@ export const discordAnnouncementTemplates: BlogPost = {
     <>
       <h2>Keep Building Your Server</h2>
       <ul>
+        <li>
+          <Link href="/blog/how-to-make-a-poll-in-discord">How to make a poll in Discord</Link>: let members vote with built-in polls
+        </li>
         <li>
           <Link href="/blog/how-to-make-a-discord-server">How to make a Discord server</Link>: the full setup
           guide

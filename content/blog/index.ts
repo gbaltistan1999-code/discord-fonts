@@ -11,6 +11,7 @@ import { discordServerBannerAndIcon } from "./discord-server-banner-and-icon";
 import { discordProfileBannerAndColors } from "./discord-profile-banner-and-colors";
 import { makePrivateChannelInDiscord } from "./how-to-make-a-private-channel-in-discord";
 import { addStickersToDiscordServer } from "./how-to-add-stickers-to-discord-server";
+import { makePollInDiscord } from "./how-to-make-a-poll-in-discord";
 import { discordDisplayNameStyles } from "./discord-display-name-styles";
 import { discordWelcomeMessageIdeas } from "./discord-welcome-message-ideas";
 import { discordServerRulesTemplate } from "./discord-server-rules-template";
@@ -50,6 +51,7 @@ export interface BlogPost {
 
 /** Newest first. To add a post, create a file in this folder and list it here. */
 export const blogPosts: readonly BlogPost[] = [
+  makePollInDiscord,
   addStickersToDiscordServer,
   makePrivateChannelInDiscord,
   discordProfileBannerAndColors,
@@ -80,6 +82,7 @@ const blogTopics: Readonly<Record<string, "server" | "profile" | "text">> = {
   "how-to-make-a-discord-server": "server",
   "discord-server-banner-and-icon": "server",
   "discord-announcement-templates": "server",
+  "how-to-make-a-poll-in-discord": "server",
   "discord-server-rules-template": "server",
   "discord-welcome-message-ideas": "server",
   "how-to-make-roles-in-discord": "server",
