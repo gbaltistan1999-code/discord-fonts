@@ -307,8 +307,10 @@ export const makeRolesInDiscord: BlogPost = {
         </li>
         <li>
           <strong>Members can see channels they shouldn&apos;t:</strong> check the <code>@everyone</code> role
-          and each channel&apos;s permission settings. Channel permissions override role permissions. Our guide
-          on <Link href="/blog/how-to-make-a-private-channel-in-discord">how to make a private channel</Link> explains it step by step.
+          and each channel&apos;s permission settings. Channel permissions override role permissions. Our
+          guide on{" "}
+          <Link href="/blog/how-to-make-a-private-channel-in-discord">how to make a private channel</Link>{" "}
+          explains it step by step.
         </li>
         <li>
           <strong>The role section doesn&apos;t appear in the member list:</strong> turn on{" "}
@@ -322,13 +324,22 @@ export const makeRolesInDiscord: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
-          <Link href="/blog/how-to-make-a-poll-in-discord">How to make a poll in Discord</Link>: and control who can create them
+          <Link href="/blog/how-to-set-up-automod-in-discord">How to set up AutoMod in Discord</Link>: block
+          spam, scams and bad words automatically
         </li>
         <li>
-          <Link href="/blog/how-to-make-a-private-channel-in-discord">How to make a private channel in Discord</Link>: hide channels from everyone except chosen roles
+          <Link href="/blog/how-to-make-a-poll-in-discord">How to make a poll in Discord</Link>: and control
+          who can create them
         </li>
         <li>
-          <Link href="/blog/how-to-make-a-discord-server">How to make a Discord server</Link>: create your server and set up channels, rules and invites
+          <Link href="/blog/how-to-make-a-private-channel-in-discord">
+            How to make a private channel in Discord
+          </Link>
+          : hide channels from everyone except chosen roles
+        </li>
+        <li>
+          <Link href="/blog/how-to-make-a-discord-server">How to make a Discord server</Link>: create your
+          server and set up channels, rules and invites
         </li>
         <li>
           <Link href="/blog/aesthetic-discord-server-layout-ideas">

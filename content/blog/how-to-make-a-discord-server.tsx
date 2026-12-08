@@ -242,7 +242,10 @@ export const makeADiscordServer: BlogPost = {
         <strong>Server Settings → Emoji</strong>. Our guide on{" "}
         <Link href="/blog/how-to-add-emojis-to-discord-server">how to add emojis to a Discord server</Link>{" "}
         covers sizes, limits and fixes. Want bigger reaction images too? See{" "}
-        <Link href="/blog/how-to-add-stickers-to-discord-server">how to add stickers to a Discord server</Link>.
+        <Link href="/blog/how-to-add-stickers-to-discord-server">
+          how to add stickers to a Discord server
+        </Link>
+        .
       </p>
 
       <h2>Step 7: Invite People</h2>
@@ -297,10 +300,18 @@ export const makeADiscordServer: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
-          <Link href="/blog/how-to-make-a-private-channel-in-discord">How to make a private channel in Discord</Link>: staff chats, VIP lounges and members-only areas
+          <Link href="/blog/how-to-set-up-automod-in-discord">How to set up AutoMod in Discord</Link>: block
+          spam, scams and bad words automatically
         </li>
         <li>
-          <Link href="/blog/discord-server-banner-and-icon">Discord server banner and icon</Link>: sizes, boost levels and setup
+          <Link href="/blog/how-to-make-a-private-channel-in-discord">
+            How to make a private channel in Discord
+          </Link>
+          : staff chats, VIP lounges and members-only areas
+        </li>
+        <li>
+          <Link href="/blog/discord-server-banner-and-icon">Discord server banner and icon</Link>: sizes,
+          boost levels and setup
         </li>
         <li>
           <Link href="/blog/discord-announcement-templates">Discord announcement templates</Link>: posts for
