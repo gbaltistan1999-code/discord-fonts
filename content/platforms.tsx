@@ -93,10 +93,74 @@ const freeFireNameGroups = [
   ],
 ] as const;
 
-const freeFireNameIdeas = freeFireNameGroups.map(([group, names]) => ({
-  group,
-  names: names.map(([left, style, word, right]) => `${left} ${convert(style, word)} ${right}`),
-}));
+/** PUBG Mobile and BGMI name ideas, same shape as the Free Fire ones. An empty symbol is left out. */
+const pubgNameGroups = [
+  [
+    "Sniper and tactical",
+    [
+      ["︻デ═一", "bold-serif", "Hawk", ""],
+      ["⌖", "small-caps", "recon", "⌖"],
+      ["✜", "double-struck", "Alpha", "✜"],
+      ["▄︻デ", "bold-fraktur", "Scope", ""],
+      ["✠", "bold-fraktur", "Spectre", "✠"],
+    ],
+  ],
+  [
+    "Pro and legend",
+    [
+      ["꧁", "bold-script", "Champ", "꧂"],
+      ["♛", "bold-fraktur", "Chief", "♛"],
+      ["★彡", "double-struck", "Maverick", "彡★"],
+      ["亗", "small-caps", "ace", "亗"],
+      ["々", "bold-serif", "Titan", "々"],
+    ],
+  ],
+  [
+    "Savage and dark",
+    [
+      ["☠", "bold-fraktur", "Wraith", "☠"],
+      ["乂", "small-caps", "savage", "乂"],
+      ["✘", "fraktur", "Blade", "✘"],
+      ["⚔", "bold-serif", "Berserk", "⚔"],
+      ["☬", "bold-fraktur", "Night", "☬"],
+    ],
+  ],
+  [
+    "Clan and squad",
+    [
+      ["么", "double-struck", "Omega", "么"],
+      ["乂", "small-caps", "vortex", "乂"],
+      ["★", "bold-serif", "Squad", "★"],
+      ["々", "fraktur", "Fang", "々"],
+      ["亗", "small-caps", "rebel", "亗"],
+    ],
+  ],
+] as const;
+
+type NameGroups = readonly (readonly [string, readonly (readonly [string, string, string, string])[]])[];
+
+/** Turns [left, style, word, right] rows into copyable names, e.g. "꧁ 𝕰𝖒𝖕𝖊𝖗𝖔𝖗 ꧂". Use lowercase words for small-caps. */
+function buildNameIdeas(groups: NameGroups) {
+  return groups.map(([group, names]) => ({
+    group,
+    names: names.map(([left, style, word, right]) =>
+      [left, convert(style, word), right].filter(Boolean).join(" "),
+    ),
+  }));
+}
+
+const freeFireNameIdeas = buildNameIdeas(freeFireNameGroups);
+const pubgNameIdeas = buildNameIdeas(pubgNameGroups);
+
+/** Tap-to-copy name ideas, grouped, for a game page. */
+function NameIdeas({ ideas }: { ideas: ReturnType<typeof buildNameIdeas> }) {
+  return ideas.map(({ group, names }) => (
+    <div key={group}>
+      <h3>{group}</h3>
+      <CopyChipRow items={names} />
+    </div>
+  ));
+}
 
 export const platformPages: readonly PlatformPage[] = [
   {
@@ -1699,12 +1763,7 @@ export const platformPages: readonly PlatformPage[] = [
           Need inspiration? Tap a name to copy it, or type your own name in the generator above to get the
           same look. All of these are short enough to fit most Free Fire name limits.
         </p>
-        {freeFireNameIdeas.map(({ group, names }) => (
-          <div key={group}>
-            <h3>{group}</h3>
-            <CopyChipRow items={names} />
-          </div>
-        ))}
+        <NameIdeas ideas={freeFireNameIdeas} />
         <p>
           Some symbols may not be accepted by Free Fire or may show as boxes on older phones. If a name is
           rejected, swap the side symbols for ★ or ♛, or keep only the styled letters.
@@ -1824,6 +1883,18 @@ export const platformPages: readonly PlatformPage[] = [
           <li>乂 ᴅᴇᴀᴅʟʏ 乂 (Tiny Caps with 乂)</li>
           <li>☠ 𝙻𝚎𝚐𝚎𝚗𝚍 ☠ (Skull frame)</li>
         </ul>
+
+        <h2>Cool PUBG and BGMI Name Ideas</h2>
+        <p>
+          Tap a name to copy it, or type your own name in the generator above to get the same style. These are
+          kept short so they fit the PUBG Mobile and BGMI name limit, and they use symbols instead of emoji,
+          which are usually blocked in names.
+        </p>
+        <NameIdeas ideas={pubgNameIdeas} />
+        <p>
+          If the game rejects a name, a symbol isn&apos;t allowed. Swap the side symbols for ★ or 乂, or keep
+          only the styled letters.
+        </p>
 
         <h2>How to Change Your Name in PUBG Mobile or BGMI</h2>
         <ol>
