@@ -1,5 +1,7 @@
 import Link from "next/link";
 import type { FeaturedStyles } from "@/components/FontGenerator";
+import { CopyChipRow } from "@/components/ServerLayouts";
+import { convert } from "@/lib/fonts";
 import type { Faq } from "./faqs";
 
 export interface PlatformPage {
@@ -46,6 +48,55 @@ function WhereItWorks({ rows }: { rows: readonly (readonly [string, string, stri
 }
 
 const generatorLink = <Link href="/">Discord Fonts generator</Link>;
+
+/** Free Fire name ideas: [group, [left symbol, style id, word, right symbol][]]. Built with the site's own fonts. */
+const freeFireNameGroups = [
+  [
+    "Royal",
+    [
+      ["꧁", "bold-fraktur", "Emperor", "꧂"],
+      ["♛", "bold-script", "Royal", "♛"],
+      ["★彡", "double-struck", "Legend", "彡★"],
+      ["♕", "bold-script", "Queen", "♕"],
+      ["꧁", "small-caps", "sultan", "꧂"],
+    ],
+  ],
+  [
+    "Gothic and dark",
+    [
+      ["乂", "bold-fraktur", "Reaper", "乂"],
+      ["☠", "bold-fraktur", "Venom", "☠"],
+      ["亗", "small-caps", "phantom", "亗"],
+      ["⚔", "fraktur", "Demon", "⚔"],
+      ["✘", "bold-serif", "Rogue", "✘"],
+    ],
+  ],
+  [
+    "Cute",
+    [
+      ["♡", "bold-script", "Bunny", "♡"],
+      ["˚ʚ", "small-caps", "angel", "ɞ˚"],
+      ["✿", "bold-script", "Sakura", "✿"],
+      ["꒰", "small-caps", "kitty", "꒱"],
+      ["☁", "script", "Dreamy", "☁"],
+    ],
+  ],
+  [
+    "Clan and pro",
+    [
+      ["亗", "small-caps", "pro", "亗"],
+      ["么", "double-struck", "Viper", "么"],
+      ["乂", "bold-serif", "Fury", "乂"],
+      ["★", "bold-fraktur", "Sniper", "★"],
+      ["々", "small-caps", "hunter", "々"],
+    ],
+  ],
+] as const;
+
+const freeFireNameIdeas = freeFireNameGroups.map(([group, names]) => ({
+  group,
+  names: names.map(([left, style, word, right]) => `${left} ${convert(style, word)} ${right}`),
+}));
 
 export const platformPages: readonly PlatformPage[] = [
   {
@@ -1642,6 +1693,22 @@ export const platformPages: readonly PlatformPage[] = [
           <li>♛ 𝔅𝔬𝔰𝔰 ♛ (Crowned)</li>
           <li>亗 ᴋɪɴɢ 亗 (Tiny Caps with a symbol on each side)</li>
         </ul>
+
+        <h2>Cool Free Fire Name Ideas</h2>
+        <p>
+          Need inspiration? Tap a name to copy it, or type your own name in the generator above to get the
+          same look. All of these are short enough to fit most Free Fire name limits.
+        </p>
+        {freeFireNameIdeas.map(({ group, names }) => (
+          <div key={group}>
+            <h3>{group}</h3>
+            <CopyChipRow items={names} />
+          </div>
+        ))}
+        <p>
+          Some symbols may not be accepted by Free Fire or may show as boxes on older phones. If a name is
+          rejected, swap the side symbols for ★ or ♛, or keep only the styled letters.
+        </p>
 
         <h2>How to Change Your Free Fire Name</h2>
         <ol>
