@@ -12,7 +12,7 @@ export const discordDisplayNameStyles: BlogPost = {
   tagline: "Nitro name styles & the free alternative",
   icon: "type",
   datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-06",
   readingMinutes: 6,
   hideGeneratorCta: true,
   faqs: [
@@ -25,6 +25,11 @@ export const discordDisplayNameStyles: BlogPost = {
       question: "Why can't I find Display Name Styles in my settings?",
       answer:
         "Discord has been rolling the feature out gradually, so check that you have an active Nitro subscription and that your app is up to date. Look for Display Name Style in Edit Profile (or User Settings → Profiles). If it still isn't there, it may not have reached your account yet.",
+    },
+    {
+      question: "How do I make my name glow on Discord?",
+      answer:
+        "Use the Neon effect in Display Name Styles (Nitro). Open Edit Profile, choose Display Name Style, pick Neon and a color, then save. Without Nitro there's no glow effect, but you can still style your name with free Unicode fonts.",
     },
     {
       question: "Can other people see my display name style?",
@@ -77,8 +82,9 @@ export const discordDisplayNameStyles: BlogPost = {
         </li>
         <li>
           <strong>An effect,</strong> such as <strong>Solid</strong>, <strong>Gradient</strong>,{" "}
-          <strong>Neon</strong>, <strong>Toon</strong> and <strong>Pop</strong>. Discord has added more over
-          time, so your app may show extra options.
+          <strong>Neon</strong>, <strong>Toon</strong> and <strong>Pop</strong>. Neon is the one that makes
+          your name <strong>glow</strong>. Discord has added more over time, so your app may show extra
+          options.
         </li>
         <li>
           <strong>Colors</strong> for the effect, so your name can match your profile theme.
@@ -245,7 +251,8 @@ export const discordDisplayNameStyles: BlogPost = {
       <h2>More Ways to Customize Your Discord</h2>
       <ul>
         <li>
-          <Link href="/blog/discord-profile-banner-and-colors">Discord profile banner and colors</Link>: banner size, banner color and profile themes
+          <Link href="/blog/discord-profile-banner-and-colors">Discord profile banner and colors</Link>:
+          banner size, banner color and profile themes
         </li>
         <li>
           <Link href="/blog/how-to-change-font-on-discord">How to change your font on Discord</Link>: fancy
