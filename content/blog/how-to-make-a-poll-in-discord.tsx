@@ -308,6 +308,10 @@ export const makePollInDiscord: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
+          <Link href="/blog/how-to-create-events-in-discord">How to create events in Discord</Link>: schedule
+          game nights, Q&amp;As and more
+        </li>
+        <li>
           <Link href="/blog/discord-announcement-templates">Discord announcement templates</Link>: updates,
           events and giveaways to copy
         </li>

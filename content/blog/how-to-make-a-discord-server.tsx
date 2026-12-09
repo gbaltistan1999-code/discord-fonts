@@ -300,6 +300,10 @@ export const makeADiscordServer: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
+          <Link href="/blog/how-to-create-events-in-discord">How to create events in Discord</Link>: schedule
+          game nights, Q&amp;As and more
+        </li>
+        <li>
           <Link href="/blog/how-to-set-up-automod-in-discord">How to set up AutoMod in Discord</Link>: block
           spam, scams and bad words automatically
         </li>

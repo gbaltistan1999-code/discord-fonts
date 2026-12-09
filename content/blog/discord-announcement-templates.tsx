@@ -328,7 +328,12 @@ export const discordAnnouncementTemplates: BlogPost = {
       <h2>Keep Building Your Server</h2>
       <ul>
         <li>
-          <Link href="/blog/how-to-make-a-poll-in-discord">How to make a poll in Discord</Link>: let members vote with built-in polls
+          <Link href="/blog/how-to-create-events-in-discord">How to create events in Discord</Link>: schedule
+          game nights, Q&amp;As and more
+        </li>
+        <li>
+          <Link href="/blog/how-to-make-a-poll-in-discord">How to make a poll in Discord</Link>: let members
+          vote with built-in polls
         </li>
         <li>
           <Link href="/blog/how-to-make-a-discord-server">How to make a Discord server</Link>: the full setup
